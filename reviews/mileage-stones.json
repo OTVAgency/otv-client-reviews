@@ -1,0 +1,67 @@
+{
+  "brand": "Mileage stones",
+  "reviewer": "Miles Walton",
+  "round": "Round 01",
+  "recipient": "cory@otv.agency",
+  "description": "Three stone and lettering directions for Mileage stones, prepared by OTV Agency.",
+  "asset_dir": "mileage-stones/assets",
+  "hero_title": [
+    "A stone.",
+    "A story.",
+    "Your signature."
+  ],
+  "intro": "Miles, let’s find the direction that feels like Mileage stones.",
+  "hero_copy": "Three ways to bring the wrapped stone and the name together. Take a look, pick what resonates, and tell us what to refine.",
+  "hero_image": "mileage-stones-bold-color.png",
+  "hero_alt": "Bold geometric wrapped stone above stacked Mileage stones lettering",
+  "hero_caption": "01 / BOLD & GROUNDED",
+  "direction_title": "Let the stone lead.",
+  "direction_copy": "Keep the wire-wrapped centerpiece. Give the name room to breathe. Remove the outer rings so the stone and lettering carry the identity.",
+  "direction_rule": "No enclosing rings or halos",
+  "explore_title": [
+    "Three directions.",
+    "One starting point."
+  ],
+  "compare_copy": "Compare the stone shapes and lettering separately. You might prefer the stone from one direction and the type from another.",
+  "concepts": [
+    {
+      "title": "Bold & grounded",
+      "image": "mileage-stones-bold-color.png",
+      "alt": "Geometric wrapped stone and bold stacked serif lettering",
+      "description": "A faceted stone with strong, stacked serif lettering. A clear, confident presence."
+    },
+    {
+      "title": "Soft & graceful",
+      "image": "mileage-stones-soft-color.png",
+      "alt": "Rose-colored stone wrapped in copper with graceful Mileage stones lettering",
+      "description": "Rose and copper tones with flowing serif lettering. A warmer, more delicate expression."
+    },
+    {
+      "title": "Open stamp",
+      "image": "mileage-stones-open-stamp-color.png",
+      "alt": "Oval wire-wrapped gemstone with arced lettering and no enclosing ring",
+      "description": "Arced lettering frames an intricate wrapped stone. A decorative stamp feel, with no drawn outer border."
+    }
+  ],
+  "feature": {
+    "nav": "One color",
+    "eyebrow": "02 — SIMPLIFY",
+    "title": [
+      "The bold direction.",
+      "In a single color."
+    ],
+    "image": "mileage-stones-bold-black-vector.svg",
+    "alt": "Black-only vector of the bold Mileage stones logo",
+    "copy": "The same stone and stacked lettering, reduced to black. This is a first look at how the direction holds together without the color palette.",
+    "note": "A scalable SVG concept is included. Fine detail and small-size readability can be refined once a direction is chosen.",
+    "download": "mileage-stones-bold-black-vector.svg",
+    "download_label": "Download the SVG"
+  },
+  "board": "mileage-stones-review-board-r1.png",
+  "feedback_title": [
+    "What feels",
+    "like you?"
+  ],
+  "feedback_copy": "Choose a starting point, then tell us what should stay and what should change. We’ll use your notes during our call on November 15 to agree on the next revision.",
+  "status": "Concepts for review, not final artwork."
+}

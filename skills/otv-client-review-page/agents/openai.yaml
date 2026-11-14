@@ -1,0 +1,4 @@
+interface:
+  display_name: "OTV Client Review Page"
+  short_description: "Build branded, no-login client review pages"
+  default_prompt: "Use $otv-client-review-page to prepare and publish this client's creative review using the OTV master template."
