@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#faf7f0">
+<meta name="robots" content="noindex,nofollow">
 <title>Staunton Black History Tours LLC | Our Stories Are Everywhere | Staunton, Virginia</title>
 <meta name="description" content="Our Stories Are Everywhere — a contemporary time capsule of Black Staunton. Discover the people, places, and stories shaping our community. Coming Juneteenth 2027.">
 <meta property="og:title" content="Staunton Black History Tours LLC | Our Stories Are Everywhere">
@@ -20,7 +21,7 @@
   "@type": "Organization",
   "name": "Staunton Black History Tours LLC",
   "description": "Our Stories Are Everywhere — a contemporary time capsule of Black Staunton, Virginia.",
-  "email": "stauntonblackhistorytours@gmail.com",
+  "email": "stauntonblackhistorytour@gmail.com",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Staunton",
@@ -103,7 +104,7 @@
 <img src="hero-storefronts.jpg" width="1280" height="960" alt="A row of downtown Staunton storefronts along a sidewalk lined with streetlamps." loading="lazy">
 <figcaption><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Downtown Staunton, 2005</figcaption>
 </figure>
-<p class="credit"><a href="https://commons.wikimedia.org/wiki/File:Downtown_Staunton_VA_USA.jpg">Downtown Staunton, 2005</a> · Henri Stosch · <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 DE</a></p>
+<p class="credit"><a href="https://commons.wikimedia.org/wiki/File:Downtown_Staunton_VA_USA.jpg">Downtown Staunton, 2005</a> · Henri Stosch · <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 DE</a> · <a href="#photo-credits">Full photo credits</a></p>
 </section>
 <section id="our-story">
 <p class="label">Our Story</p>
@@ -140,12 +141,9 @@
 <p class="label">Stay Connected</p>
 <h2>Stay Connected.</h2>
 <p>Follow our journey as we prepare to launch a contemporary time capsule celebrating the history, culture and continuing legacy of Black Staunton.</p>
-<p>For business, media, educational and tourism partnership inquiries, please contact Staunton Black History Tours LLC.</p>
-<p class="notice" id="form-purpose">Send your inquiry below. On Netlify hosting it submits securely; elsewhere you can review and send, or email <a href="mailto:stauntonblackhistorytours@gmail.com">stauntonblackhistorytours@gmail.com</a> directly.</p>
+<p id="form-purpose">For general business, media, educational and tourism partnership inquiries, please complete the form below or contact us directly by email at <a href="mailto:stauntonblackhistorytour@gmail.com">stauntonblackhistorytour@gmail.com</a>.</p>
 </div>
-<form id="request" name="inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/" novalidate aria-describedby="form-purpose">
-<input type="hidden" name="form-name" value="inquiry">
-<p hidden><label>Don’t fill this out: <input name="bot-field"></label></p>
+<form id="request" name="inquiry" method="post" action="#" novalidate aria-describedby="form-purpose">
 <div id="form-errors" class="form-errors wide" role="alert" tabindex="-1" hidden>
 <p>Please fix the following before you continue.</p>
 <ul id="form-errors-list"></ul>
@@ -167,6 +165,14 @@
 <button class="button button-quiet" type="button" id="edit">Edit details</button>
 </div>
 </div>
+</section>
+<section id="photo-credits" class="photo-credits" aria-labelledby="photo-credits-heading">
+<p class="label">Attribution</p>
+<h2 id="photo-credits-heading">Photo Credits</h2>
+<ul class="photo-credit-list">
+<li><strong>Hero background</strong> — AI-generated illustration by OTV Agency. Illustrative downtown Staunton scene; not an authenticated historical photograph.</li>
+<li><strong>Gallery photograph</strong> — <a href="https://commons.wikimedia.org/wiki/File:Downtown_Staunton_VA_USA.jpg">Downtown Staunton VA USA</a> by Henri Stosch, 2 May 2005, via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 DE</a>.</li>
+</ul>
 </section>
 <script>
 const byId = id => document.getElementById(id);
@@ -284,26 +290,14 @@ byId('edit').addEventListener('click', () => {
   byId('edit').textContent = 'Edit details';
   byId('guest').focus();
 });
-byId('send').addEventListener('click', async () => {
+byId('send').addEventListener('click', () => {
   const status = byId('receipt-status');
   const sendBtn = byId('send');
   sendBtn.disabled = true;
   status.hidden = false;
-  status.classList.remove('is-error');
-  status.textContent = 'Sending…';
-  const body = new URLSearchParams(new FormData(form));
-  try {
-    const response = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
-    if (!response.ok) throw new Error('submit failed');
-    byId('receipt-note').textContent = 'Thank you. Your inquiry was sent and we will reply by email.';
-    status.textContent = 'Sent successfully.';
-    sendBtn.hidden = true;
-    byId('edit').textContent = 'Send another inquiry';
-  } catch {
-    status.textContent = 'We could not send your inquiry from this browser. Email us at stauntonblackhistorytours@gmail.com and we will help.';
-    status.classList.add('is-error');
-    sendBtn.disabled = false;
-  }
+  status.classList.add('is-error');
+  status.textContent = 'This preview is not collecting inquiries yet. Please email stauntonblackhistorytour@gmail.com and we will help.';
+  sendBtn.disabled = false;
 });
 </script>
 </main>
@@ -315,13 +309,13 @@ byId('send').addEventListener('click', async () => {
 <p class="foot-tagline">A contemporary time capsule of Black Staunton.</p>
 <p>Staunton, Virginia</p>
 <p><a href="https://stauntonblackhistorytour.com">stauntonblackhistorytour.com</a></p>
-<p><a href="mailto:stauntonblackhistorytours@gmail.com">stauntonblackhistorytours@gmail.com</a></p>
+<p><a href="mailto:stauntonblackhistorytour@gmail.com">stauntonblackhistorytour@gmail.com</a></p>
 </div>
 <nav aria-label="Footer"><h3>Explore</h3><a href="#the-experience">The Experience</a><a href="#our-collections">Our Collections</a><a href="#our-story">Our Story</a><a href="#faq">FAQ</a><a href="#stay-connected">Stay Connected</a></nav>
 <div><h3>Stay Connected</h3><a href="https://www.facebook.com/StauntonBlackHistoryTours" target="_blank" rel="noopener noreferrer">Follow us on Facebook</a>
-<p class="foot-legal"><span>Privacy Notice</span> · <span>Customer Terms</span> <em>(pending final review)</em></p></div>
+<p class="foot-legal"><a href="#photo-credits">Photo credits</a> · <a href="privacy.html">Privacy Notice</a></p></div>
 </div>
-<div class="credits"><span>© 2026 Staunton Black History Tours LLC</span><span>Downtown Staunton, 2005, by Henri Stosch, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 DE</a>.</span><a href="#top">Back to top</a></div>
+<div class="credits"><span>© 2026 Staunton Black History Tours LLC</span><a href="#top">Back to top</a></div>
 </footer>
 </body>
 </html>
